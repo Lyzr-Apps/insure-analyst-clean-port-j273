@@ -1,0 +1,42 @@
+{
+  "agent_name": "Insurance Advisor Manager",
+  "agent_id": "699961cfdeebc613f15864ee",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_manager": true,
+  "schema": {
+    "best_match_insurer": {
+      "type": "string",
+      "description": "Name of the best-match insurance company"
+    },
+    "best_match_plan": {
+      "type": "string",
+      "description": "Specific plan name recommended"
+    },
+    "estimated_premium": {
+      "type": "string",
+      "description": "Estimated annual premium in Indian Rupees"
+    },
+    "claim_settlement_ratio": {
+      "type": "string",
+      "description": "Latest claim settlement ratio percentage"
+    },
+    "coverage_highlights": {
+      "type": "string",
+      "description": "Key coverage features relevant to the user's needs"
+    },
+    "justification": {
+      "type": "string",
+      "description": "Detailed paragraph explaining why this is the best fit"
+    },
+    "alternatives": {
+      "type": "string",
+      "description": "2-3 runner-up alternatives with brief comparisons"
+    },
+    "follow_up_context": {
+      "type": "string",
+      "description": "Context for follow-up questions"
+    }
+  }
+}

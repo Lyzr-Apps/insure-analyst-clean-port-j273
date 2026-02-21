@@ -1,0 +1,16 @@
+{
+  "agents": {
+    "insurance_advisor_manager": {
+      "agent_id": "699961cfdeebc613f15864ee",
+      "type": "manager"
+    },
+    "health_insurance_research_agent": {
+      "agent_id": "699961bd72a2e3b0eaab9779",
+      "type": "sub-agent"
+    },
+    "recommendation_engine_agent": {
+      "agent_id": "699961bd2361782dde9da30f",
+      "type": "sub-agent"
+    }
+  }
+}

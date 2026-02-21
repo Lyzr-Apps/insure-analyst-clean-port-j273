@@ -1,0 +1,26 @@
+{
+  "agent_name": "Health Insurance Research Agent",
+  "agent_id": "699961bd72a2e3b0eaab9779",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_manager": false,
+  "schema": {
+    "research_summary": {
+      "type": "string",
+      "description": "Brief overview of the research findings"
+    },
+    "insurers": {
+      "type": "string",
+      "description": "Detailed data on each relevant insurer and their plans, organized by insurer name"
+    },
+    "market_insights": {
+      "type": "string",
+      "description": "Key market trends and insights relevant to the user's requirements"
+    },
+    "data_sources": {
+      "type": "string",
+      "description": "Sources and references for the data provided"
+    }
+  }
+}

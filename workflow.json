@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Requirements",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Insurance Advisor Manager",
+      "nodeCategory": "agent",
+      "agent_id": "699961cfdeebc613f15864ee"
+    },
+    {
+      "id": "research_agent",
+      "type": "Agent",
+      "label": "Health Insurance Research Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699961bd72a2e3b0eaab9779"
+    },
+    {
+      "id": "recommendation_agent",
+      "type": "Agent",
+      "label": "Recommendation Engine Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699961bd2361782dde9da30f"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Recommendation Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "research_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "recommendation_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "output_node"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "agent_name": "Insurance Advisor Manager",
+  "agent_id": "699961cfdeebc613f15864ee",
+  "description": "Coordinates research and recommendation sub-agents; aggregates insurer research with personalized analysis to deliver a single best-match recommendation with justification",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "best_match_insurer": "string",
+    "best_match_plan": "string",
+    "estimated_premium": "string",
+    "claim_settlement_ratio": "string",
+    "coverage_highlights": "string",
+    "justification": "string",
+    "alternatives": "string",
+    "follow_up_context": "string"
+  },
+  "example_response": {
+    "best_match_insurer": "sample string",
+    "best_match_plan": "sample string",
+    "estimated_premium": "sample string",
+    "claim_settlement_ratio": "sample string",
+    "coverage_highlights": "sample string",
+    "justification": "sample string",
+    "alternatives": "sample string",
+    "follow_up_context": "sample string"
+  }
+}
